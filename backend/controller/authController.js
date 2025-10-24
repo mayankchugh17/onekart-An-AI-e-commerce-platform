@@ -71,7 +71,6 @@ try {
     console.log("logOut error")
     return res.status(500).json({message:`LogOut error ${error}`})
 }
-    
 }
 
 
