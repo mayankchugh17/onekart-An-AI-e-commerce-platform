@@ -109,16 +109,7 @@ function Order() {
                       <p className="md:text-[17px] text-[10px] text-[#f3f9fc]">Expected Delivery: {formatDate(deliveryDate)}</p>
                     </div>
                 </div>
-                <div className="absolute md:right-[5%] right-[1%] md:top-[40%] top-[70%]">
-                  
-                  <button
-                    className="md:px-[15px] px-[5px] py-[3px] md:py-[7px] rounded-md bg-[#101919] text-[#f3f9fc] text-[12px] md:text-[16px] cursor-pointe active:bg-slate-500"
-                    onClick={loadOrderData}
-                  >
-                    Track Order
-                  </button>
-                  
-                </div>
+               
               </div>
             </div>
           </div>
