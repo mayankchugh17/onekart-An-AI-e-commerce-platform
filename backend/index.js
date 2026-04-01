@@ -21,17 +21,15 @@ app.use(cors({
  credentials:true
 }))
 
-app.use("/api/auth",authRoutes)
-app.use("/api/user",userRoutes)
-app.use("/api/product",productRoutes)
-app.use("/api/cart",cartRoutes)
-app.use("/api/order",orderRoutes)
-
-
+app.use("/api/auth", authRoutes)
+app.use("/api/user", userRoutes)
+app.use("/api/product", productRoutes)
+app.use("/api/cart", cartRoutes)
+app.use("/api/order", orderRoutes)
 
 
 app.listen(port,()=>{
-    console.log("Hello From Server")
+    console.log("Server has been started!!!")
     connectDb()
 })
 

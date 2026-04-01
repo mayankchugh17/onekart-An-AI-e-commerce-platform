@@ -12,7 +12,7 @@ export const registration = async (req,res) => {
         return res.status(400).json({message:"User already exist"})
     }
     if(!validator.isEmail(email)){
-         return res.status(400).json({message:"Enter valid Email"})
+        return res.status(400).json({message:"Enter valid Email"})
     }
     if(password.length < 8){
         return res.status(400).json({message:"Enter Strong Password"})
@@ -58,8 +58,7 @@ export const login = async (req,res) => {
 
     } catch (error) {
          console.log("login error")
-    return res.status(500).json({message:`Login error ${error}`})
-        
+        return res.status(500).json({message:`Login error ${error}`})    
     }
     
 }
@@ -72,7 +71,6 @@ try {
     return res.status(500).json({message:`LogOut error ${error}`})
 }
 }
-
 
 export const googleLogin = async (req,res) => {
     try {

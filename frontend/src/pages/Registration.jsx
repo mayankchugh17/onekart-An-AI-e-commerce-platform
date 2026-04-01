@@ -9,7 +9,7 @@ import { useContext } from 'react';
 import { authDataContext } from '../context/authContext';
 import axios from 'axios'
 import { signInWithPopup } from 'firebase/auth';
-import { auth, provider } from '../../utils/Firebase';
+import { auth, provider } from '../../utils/Firebase.js';
 import { userDataContext } from '../context/UserContext';
 import { toast } from 'react-toastify';
 import Loading from '../component/Loading';
@@ -61,7 +61,6 @@ function Registration() {
             console.log(error)
             toast.error("User Registration Failed")
         }
-        
     }
   
   return (

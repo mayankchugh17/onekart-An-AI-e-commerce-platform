@@ -108,6 +108,7 @@ export const userOrders = async (req,res) => {
       try {
         const userId = req.userId;
         const orders = await Order.find({userId})
+        console.log("Orders is ", orders)
         return res.status(200).json(orders)
     } catch (error) {
         console.log(error)

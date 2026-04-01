@@ -8,6 +8,7 @@ const isAuth = async (req,res,next) => {
         if(!token){
             return res.status(400).json({message:"user does not have token"})
         }
+        
         let verifyToken = jwt.verify(token,process.env.JWT_SECRET)
 
         if(!verifyToken){
@@ -19,7 +20,7 @@ const isAuth = async (req,res,next) => {
     } catch (error) {
          console.log("isAuth error")
     return res.status(500).json({message:`isAuth error ${error}`})
-        
+  
     }
 }
 

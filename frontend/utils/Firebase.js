@@ -1,17 +1,19 @@
-import {getAuth, GoogleAuthProvider} from "firebase/auth"
 import { initializeApp } from "firebase/app";
+import { getAuth,GoogleAuthProvider } from "firebase/auth";
+
+
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_APIKEY ,
-  authDomain: "loginonecart.firebaseapp.com",
-  projectId: "loginonecart",
-  storageBucket: "loginonecart.firebasestorage.app",
-  messagingSenderId: "242165258894",
-  appId: "1:242165258894:web:0155a2ced93e20073247df"
+  apiKey: "AIzaSyAaRcq2RiYmwLD81GJDpDWaZuw8R4gOMdQ" || process.env.VITE_FIREBASE_APIKEY,
+  authDomain: "loginonecart-9f6b2.firebaseapp.com",
+  projectId: "loginonecart-9f6b2",
+  storageBucket: "loginonecart-9f6b2.firebasestorage.app",
+  messagingSenderId: "987633620215",
+  appId: "1:987633620215:web:7e7aef8ea146796d75aff2"
 };
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app)
-const provider = new GoogleAuthProvider()
 
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);  
+const auth = getAuth(app); // You can export other Firebase services as needed
+const provider = new GoogleAuthProvider();
 
-export {auth , provider}
-
+export { auth, provider };
